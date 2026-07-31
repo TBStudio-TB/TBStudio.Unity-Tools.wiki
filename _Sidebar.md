@@ -1,9 +1,8 @@
 ### Documentation
 
 * [[Home]]
-* [[How To]]
 * [[Installation]]
-* [[API Reference]]
+* [[How To]]
 
 ---
 
