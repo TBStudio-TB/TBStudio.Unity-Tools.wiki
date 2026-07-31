@@ -1,6 +1,6 @@
 # My Unity Package
 
-Welcome to the documentation for **My Unity Package**.
+Welcome to the documentation for **TB Studio Tools**.
 
 ## Quick Links
 * [[How To]] - Quick start guide and common tasks
