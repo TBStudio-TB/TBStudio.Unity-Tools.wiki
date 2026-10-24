@@ -24,7 +24,7 @@ Here you'll find step-by-step guides for common workflows.
 ---
 
 ## How to use Task List Window
-1. Go to the to and click TB Studio -> Window -> Task List.
+1. Go to the top and click TB Studio -> Window -> Task List.
 2. Load the Task List save file you want.
 3. You can search task by name.
 4. You can add a new task by typing in a task and clicking add (or clicking the return key).
