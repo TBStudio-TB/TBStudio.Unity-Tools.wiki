@@ -1,8 +1,8 @@
 ### Documentation
 
 * [[Home]]
-* [[Installation]]
 * [[How To]]
+    * [[Installation]]
     * [[Task Lists]]
     * [[Project Builder]]
 
