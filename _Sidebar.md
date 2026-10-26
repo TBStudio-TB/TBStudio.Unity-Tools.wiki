@@ -3,7 +3,7 @@
 * [[Home]]
 * [[Installation]]
 * [[How To]]
-    * [[Task lists]]
+    * [[Task Lists]]
     * [[Project Builder]]
 
 ---
