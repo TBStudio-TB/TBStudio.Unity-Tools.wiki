@@ -8,3 +8,4 @@ Welcome to the documentation for **TB Studio Tools**.
 
 ## Overview
 - Check progress using a 'Task list'
+- Build you project using predefined Build configs using 'Project builder'
