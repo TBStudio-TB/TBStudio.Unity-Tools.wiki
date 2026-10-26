@@ -1,6 +1,6 @@
 # Troubleshooting & FAQ
 
-Common errors, edge cases, and frequently asked questions for **[Package Name]**.
+Common errors, edge cases, and frequently asked questions for **TB Studio tools**.
 
 ---
 
@@ -27,11 +27,8 @@ Before diving into specific issues, run through this quick checklist:
 
 ## ❓ Frequently Asked Questions (FAQ)
 
-#### Q: Is this package compatible with the Universal Render Pipeline (URP) / HDRP?
-> **A:** No, all shaders and UI components are built to support URP. (HDRP is not tested)
-
-#### Q: Does this package allocate garbage in `Update()` loops?
-> **A:** No. All runtime allocations are pooled or pre-allocated during initialization to prevent GC spikes.
+#### Q: Is the package also in the build itself?
+> **A:** No, Currently the package is only with code for the editor.
 
 ---
 
