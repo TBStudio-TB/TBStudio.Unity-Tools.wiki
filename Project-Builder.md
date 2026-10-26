@@ -1,8 +1,8 @@
 #### How to use project builder:
 
 ### Table of contents:
-* [Make/Setup build config files](#How-to-create-a-build-config-file)
-* [Use of the editor window](#How-to-use-Project-Builder-Window)
+* [Make/Setup build config files](#1-How-to-create-a-build-config-file)
+* [Use of the editor window](#2-How-to-use-Project-Builder-Window)
 
 ---
 
