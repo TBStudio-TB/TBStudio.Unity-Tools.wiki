@@ -6,7 +6,7 @@ Here you'll find step-by-step guide for installing the package.
 
 ## How to Install (using OpenUPM)
 1. Open **Edit > Project Settings > Package Manager**
-2. add a new scope Registry (or edit the existing OPenUPM entry):
+2. add a new scope Registry (or edit the existing OpenUPM entry):
     - Name: package.openupm.com
     - URL: https://package.openupm.com
     - Scope(s): com.tbstudio.be
