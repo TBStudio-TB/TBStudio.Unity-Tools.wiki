@@ -1,5 +1,10 @@
-### How to use task lists:
+#### How to use task lists:
 
+### Table of contents:
+* [Make task list save files](#1-How-to-create-a-task-list-save-file)
+* [Use of the editor window](#2-How-to-use-Task-List-Window)
+
+---
 ## 1. How to create a task list save file
 1. Create Editor Folder In project.
 2. (Optional) create a Task List folder in the editor folder.
